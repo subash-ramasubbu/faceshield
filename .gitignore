@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+*.pt
+*.npz
+__pycache__/
+*.pyc
+.DS_Store
